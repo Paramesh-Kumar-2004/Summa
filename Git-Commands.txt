@@ -508,11 +508,7 @@ Git Remote Rename
 
 
 Git Push (Advanced)
-
-git push --force – Forcefully updates the remote branch and may overwrite remote commits.
-
-git push --force-with-lease – Force-pushes only if the remote branch has not changed unexpectedly.
-
-git push origin HEAD – Pushes the current local branch to the remote branch with the same name.
-
-git push origin HEAD:branch-name – Pushes the current local branch to a specific remote branch.
+    git push --force – Forcefully updates the remote branch and may overwrite remote commits.
+    git push --force-with-lease – Force-pushes only if the remote branch has not changed unexpectedly.
+    git push origin HEAD – Pushes the current local branch to the remote branch with the same name.
+    git push origin HEAD:branch-name – Pushes the current local branch to a specific remote branch.
