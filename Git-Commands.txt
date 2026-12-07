@@ -520,13 +520,8 @@ Git Push (Advanced)
 
 
 Git Clean (Advanced)
-
-git clean -i – Opens interactive mode to select which untracked files and directories to delete.
-
-git clean -d -n – Previews untracked files and directories that would be deleted.
-
-git clean -x -n – Previews all untracked files, including ignored files, that would be deleted.
-
-git clean -fX – Deletes ignored files from the working directory.
-
-git clean -fdx – Deletes all untracked files and directories, including ignored files.
+    git clean -i – Opens interactive mode to select which untracked files and directories to delete.
+    git clean -d -n – Previews untracked files and directories that would be deleted.
+    git clean -x -n – Previews all untracked files, including ignored files, that would be deleted.
+    git clean -fX – Deletes ignored files from the working directory.
+    git clean -fdx – Deletes all untracked files and directories, including ignored files.
