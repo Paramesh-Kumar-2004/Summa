@@ -531,11 +531,7 @@ Git Clean (Advanced)
 
 
 Git Credential
-
-git config --global credential.helper manager – Configures Git to use Git Credential Manager for securely storing and managing Git credentials.
-
-git credential-manager --version – Displays the installed Git Credential Manager version.
-
-git credential-manager configure – Configures Git Credential Manager for Git authentication.
-
-git credential-manager github login – Starts GitHub authentication through Git Credential Manager.
+    git config --global credential.helper manager – Configures Git to use Git Credential Manager for securely storing and managing Git credentials.
+    git credential-manager --version – Displays the installed Git Credential Manager version.
+    git credential-manager configure – Configures Git Credential Manager for Git authentication.
+    git credential-manager github login – Starts GitHub authentication through Git Credential Manager.
