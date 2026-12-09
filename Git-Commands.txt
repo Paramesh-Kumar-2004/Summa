@@ -545,11 +545,7 @@ Git Credential
 
 
 Git Archive (Advanced)
-
-git archive --format=zip HEAD -o backup.zip – Creates a ZIP archive of the current commit.
-
-git archive --format=zip HEAD -o backup.zip folder-name – Creates a ZIP archive containing only a specific folder.
-
-git archive --format=zip branch-name -o backup.zip – Creates a ZIP archive from a specific branch.
-
-git archive --format=zip commit-hash -o backup.zip – Creates a ZIP archive from a specific commit.
+    git archive --format=zip HEAD -o backup.zip – Creates a ZIP archive of the current commit.
+    git archive --format=zip HEAD -o backup.zip folder-name – Creates a ZIP archive containing only a specific folder.
+    git archive --format=zip branch-name -o backup.zip – Creates a ZIP archive from a specific branch.
+    git archive --format=zip commit-hash -o backup.zip – Creates a ZIP archive from a specific commit.
