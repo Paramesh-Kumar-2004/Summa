@@ -549,3 +549,17 @@ Git Archive (Advanced)
     git archive --format=zip HEAD -o backup.zip folder-name – Creates a ZIP archive containing only a specific folder.
     git archive --format=zip branch-name -o backup.zip – Creates a ZIP archive from a specific branch.
     git archive --format=zip commit-hash -o backup.zip – Creates a ZIP archive from a specific commit.
+
+
+
+
+
+
+
+Git Remote Update
+
+git remote update – Fetches updates from all configured remotes.
+
+git remote update origin – Fetches updates from the specified remote repository.
+
+git remote update --prune – Fetches updates and removes outdated remote-tracking branches that no longer exist on the remote.
