@@ -560,3 +560,17 @@ Git Remote Update
     git remote update – Fetches updates from all configured remotes.
     git remote update origin – Fetches updates from the specified remote repository.
     git remote update --prune – Fetches updates and removes outdated remote-tracking branches that no longer exist on the remote.
+
+
+
+
+
+Git Rev-Parse
+
+git rev-parse HEAD – Displays the full commit hash of the current commit.
+
+git rev-parse --short HEAD – Displays the shortened commit hash.
+
+git rev-parse --show-toplevel – Displays the root directory of the current Git repository.
+
+git rev-parse --abbrev-ref HEAD – Displays the name of the current branch.
