@@ -566,11 +566,7 @@ Git Remote Update
 
 
 Git Rev-Parse
-
-git rev-parse HEAD – Displays the full commit hash of the current commit.
-
-git rev-parse --short HEAD – Displays the shortened commit hash.
-
-git rev-parse --show-toplevel – Displays the root directory of the current Git repository.
-
-git rev-parse --abbrev-ref HEAD – Displays the name of the current branch.
+    git rev-parse HEAD – Displays the full commit hash of the current commit.
+    git rev-parse --short HEAD – Displays the shortened commit hash.
+    git rev-parse --show-toplevel – Displays the root directory of the current Git repository.
+    git rev-parse --abbrev-ref HEAD – Displays the name of the current branch.
