@@ -570,3 +570,14 @@ Git Rev-Parse
     git rev-parse --short HEAD – Displays the shortened commit hash.
     git rev-parse --show-toplevel – Displays the root directory of the current Git repository.
     git rev-parse --abbrev-ref HEAD – Displays the name of the current branch.
+
+
+
+
+
+
+Git Remote Show
+
+git remote show origin – Displays detailed information about the remote repository, including tracked branches, push settings, and remote HEAD.
+
+git remote show -n origin – Displays cached remote information without contacting the remote server.
