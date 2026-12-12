@@ -577,7 +577,5 @@ Git Rev-Parse
 
 
 Git Remote Show
-
-git remote show origin – Displays detailed information about the remote repository, including tracked branches, push settings, and remote HEAD.
-
-git remote show -n origin – Displays cached remote information without contacting the remote server.
+    git remote show origin – Displays detailed information about the remote repository, including tracked branches, push settings, and remote HEAD.
+    git remote show -n origin – Displays cached remote information without contacting the remote server.
