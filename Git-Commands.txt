@@ -579,3 +579,20 @@ Git Rev-Parse
 Git Remote Show
     git remote show origin – Displays detailed information about the remote repository, including tracked branches, push settings, and remote HEAD.
     git remote show -n origin – Displays cached remote information without contacting the remote server.
+
+
+
+
+
+
+
+
+Git Symbolic-Ref
+
+git symbolic-ref HEAD – Displays the full reference name of the current branch.
+
+git symbolic-ref --short HEAD – Displays the current branch name.
+
+git symbolic-ref refs/remotes/origin/HEAD – Displays the default branch reference of the origin remote.
+
+git symbolic-ref HEAD refs/heads/main – Sets the current branch reference to main (use carefully; this changes HEAD directly).
