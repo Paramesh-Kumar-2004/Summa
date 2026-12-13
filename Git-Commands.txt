@@ -592,3 +592,19 @@ Git Symbolic-Ref
     git symbolic-ref --short HEAD – Displays the current branch name.
     git symbolic-ref refs/remotes/origin/HEAD – Displays the default branch reference of the origin remote.
     git symbolic-ref HEAD refs/heads/main – Sets the current branch reference to main (use carefully; this changes HEAD directly).
+
+
+
+
+
+
+
+Git Rev-List
+
+git rev-list --all – Displays commit hashes from all references in the repository.
+
+git rev-list --count HEAD – Displays the total number of commits reachable from the current commit.
+
+git rev-list --max-count=5 HEAD – Displays the latest 5 commits as commit hashes.
+
+git rev-list --branches – Displays commit hashes reachable from local branches.
