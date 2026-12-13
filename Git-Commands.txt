@@ -600,11 +600,7 @@ Git Symbolic-Ref
 
 
 Git Rev-List
-
-git rev-list --all – Displays commit hashes from all references in the repository.
-
-git rev-list --count HEAD – Displays the total number of commits reachable from the current commit.
-
-git rev-list --max-count=5 HEAD – Displays the latest 5 commits as commit hashes.
-
-git rev-list --branches – Displays commit hashes reachable from local branches.
+    git rev-list --all – Displays commit hashes from all references in the repository.
+    git rev-list --count HEAD – Displays the total number of commits reachable from the current commit.
+    git rev-list --max-count=5 HEAD – Displays the latest 5 commits as commit hashes.
+    git rev-list --branches – Displays commit hashes reachable from local branches.
