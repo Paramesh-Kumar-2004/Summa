@@ -623,15 +623,9 @@ Git Check-Attr
 
 
 Git Config (Advanced)
-
-git config --list – Displays all Git configuration settings.
-
-git config --global --edit – Opens the global Git configuration file for editing.
-
-git config --local --list – Displays configuration settings for the current repository.
-
-git config --show-origin --list – Displays configuration settings along with the files where they are defined.
-
-git config --unset user.name – Removes the local user.name configuration.
-
-git config --global --unset user.name – Removes the global user.name configuration.
+    git config --list – Displays all Git configuration settings.
+    git config --global --edit – Opens the global Git configuration file for editing.
+    git config --local --list – Displays configuration settings for the current repository.
+    git config --show-origin --list – Displays configuration settings along with the files where they are defined.
+    git config --unset user.name – Removes the local user.name configuration.
+    git config --global --unset user.name – Removes the global user.name configuration.
