@@ -615,3 +615,23 @@ Git Check-Attr
     git check-attr attribute-name -- filename – Displays the value of a specific Git attribute for a file.
     git check-attr --all -- filename – Displays all Git attributes configured for a specific file.
     git check-attr -a -- filename – Checks all attributes applied to a file.
+
+
+
+
+
+
+
+Git Config (Advanced)
+
+git config --list – Displays all Git configuration settings.
+
+git config --global --edit – Opens the global Git configuration file for editing.
+
+git config --local --list – Displays configuration settings for the current repository.
+
+git config --show-origin --list – Displays configuration settings along with the files where they are defined.
+
+git config --unset user.name – Removes the local user.name configuration.
+
+git config --global --unset user.name – Removes the global user.name configuration.
