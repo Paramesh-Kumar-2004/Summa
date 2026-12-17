@@ -606,3 +606,15 @@ Git Rev-List
     git rev-list --branches – Displays commit hashes reachable from local branches.
 
 
+
+
+
+
+
+Git Check-Attr
+
+git check-attr attribute-name -- filename – Displays the value of a specific Git attribute for a file.
+
+git check-attr --all -- filename – Displays all Git attributes configured for a specific file.
+
+git check-attr -a -- filename – Checks all attributes applied to a file.
