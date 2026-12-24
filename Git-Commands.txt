@@ -654,11 +654,7 @@ Git Init (Advanced)
 
 
 Git Show-Ref
-
-git show-ref – Displays references and their corresponding commit hashes in the repository.
-
-git show-ref --heads – Displays all local branch references.
-
-git show-ref --tags – Displays all tag references.
-
-git show-ref --verify refs/heads/main – Verifies whether the local main branch reference exists.
+    git show-ref – Displays references and their corresponding commit hashes in the repository.
+    git show-ref --heads – Displays all local branch references.
+    git show-ref --tags – Displays all tag references.
+    git show-ref --verify refs/heads/main – Verifies whether the local main branch reference exists.
