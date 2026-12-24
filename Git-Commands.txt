@@ -640,13 +640,16 @@ Git Config (Advanced)
 
 
 Git Init (Advanced)
+    git init – Initializes a new Git repository in the current directory.
+    git init project-name – Creates a new directory and initializes it as a Git repository.
+    git init --bare – Creates a bare repository without a working directory.
+    git init --initial-branch=main – Initializes a repository with main as its initial branch.
+    git init --separate-git-dir=git-folder – Creates a Git repository with its Git metadata stored in a separate directory.
 
-git init – Initializes a new Git repository in the current directory.
 
-git init project-name – Creates a new directory and initializes it as a Git repository.
 
-git init --bare – Creates a bare repository without a working directory.
 
-git init --initial-branch=main – Initializes a repository with main as its initial branch.
 
-git init --separate-git-dir=git-folder – Creates a Git repository with its Git metadata stored in a separate directory.
+
+
+
