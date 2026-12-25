@@ -674,6 +674,9 @@ Git Cat-File
 
 
 
+
+
+
 Git Update-Index
 
 git update-index --refresh – Refreshes the Git index to check whether tracked files have changed.
