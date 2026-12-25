@@ -666,11 +666,7 @@ Git Show-Ref
 
 
 Git Cat-File
-
-git cat-file -t commit-hash – Displays the type of a Git object (commit, tree, blob, or tag).
-
-git cat-file -p commit-hash – Displays the contents of a Git object in a readable format.
-
-git cat-file -s commit-hash – Displays the size of a Git object in bytes.
-
-git cat-file -p HEAD – Displays the contents of the current commit object.
+    git cat-file -t commit-hash – Displays the type of a Git object (commit, tree, blob, or tag).
+    git cat-file -p commit-hash – Displays the contents of a Git object in a readable format.
+    git cat-file -s commit-hash – Displays the size of a Git object in bytes.
+    git cat-file -p HEAD – Displays the contents of the current commit object.
