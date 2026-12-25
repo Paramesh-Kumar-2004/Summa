@@ -678,13 +678,8 @@ Git Cat-File
 
 
 Git Update-Index
-
-git update-index --refresh – Refreshes the Git index to check whether tracked files have changed.
-
-git update-index --assume-unchanged filename – Tells Git to assume a tracked file has not changed.
-
-git update-index --no-assume-unchanged filename – Removes the assume-unchanged setting from a tracked file.
-
-git update-index --skip-worktree filename – Marks a tracked file to be skipped during certain working-tree operations.
-
-git update-index --no-skip-worktree filename – Removes the skip-worktree setting from a tracked file.
+    git update-index --refresh – Refreshes the Git index to check whether tracked files have changed.
+    git update-index --assume-unchanged filename – Tells Git to assume a tracked file has not changed.
+    git update-index --no-assume-unchanged filename – Removes the assume-unchanged setting from a tracked file.
+    git update-index --skip-worktree filename – Marks a tracked file to be skipped during certain working-tree operations.
+    git update-index --no-skip-worktree filename – Removes the skip-worktree setting from a tracked file.
