@@ -683,3 +683,22 @@ Git Update-Index
     git update-index --no-assume-unchanged filename – Removes the assume-unchanged setting from a tracked file.
     git update-index --skip-worktree filename – Marks a tracked file to be skipped during certain working-tree operations.
     git update-index --no-skip-worktree filename – Removes the skip-worktree setting from a tracked file.
+
+
+
+
+
+
+
+
+Git Ls-Files
+
+git ls-files – Lists all files tracked by Git in the current repository.
+
+git ls-files -m – Lists modified tracked files.
+
+git ls-files -o – Lists untracked files.
+
+git ls-files -d – Lists deleted tracked files.
+
+git ls-files --stage – Displays tracked files along with their index information.
