@@ -706,13 +706,8 @@ Git Ls-Files
 
 
 Git Ls-Tree
-
-git ls-tree HEAD – Displays the files and directories in the current commit.
-
-git ls-tree -r HEAD – Lists all files recursively in the current commit.
-
-git ls-tree -d HEAD – Displays only directories in the current commit.
-
-git ls-tree -r --name-only HEAD – Displays only file and directory paths without additional Git metadata.
-
-git ls-tree branch-name – Displays the files and directories in a specific branch.
+    git ls-tree HEAD – Displays the files and directories in the current commit.
+    git ls-tree -r HEAD – Lists all files recursively in the current commit.
+    git ls-tree -d HEAD – Displays only directories in the current commit.
+    git ls-tree -r --name-only HEAD – Displays only file and directory paths without additional Git metadata.
+    git ls-tree branch-name – Displays the files and directories in a specific branch.
