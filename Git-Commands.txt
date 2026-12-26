@@ -692,13 +692,8 @@ Git Update-Index
 
 
 Git Ls-Files
-
-git ls-files – Lists all files tracked by Git in the current repository.
-
-git ls-files -m – Lists modified tracked files.
-
-git ls-files -o – Lists untracked files.
-
-git ls-files -d – Lists deleted tracked files.
-
-git ls-files --stage – Displays tracked files along with their index information.
+    git ls-files – Lists all files tracked by Git in the current repository.
+    git ls-files -m – Lists modified tracked files.
+    git ls-files -o – Lists untracked files.
+    git ls-files -d – Lists deleted tracked files.
+    git ls-files --stage – Displays tracked files along with their index information.
