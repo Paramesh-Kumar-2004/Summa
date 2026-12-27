@@ -728,7 +728,5 @@ Git Hash-Object
 
 
 Git Write-Tree
-
-git write-tree – Creates a tree object from the current Git index (staging area) and displays its hash.
-
-git write-tree --missing-ok – Creates a tree object even if some referenced objects are missing.
+    git write-tree – Creates a tree object from the current Git index (staging area) and displays its hash.
+    git write-tree --missing-ok – Creates a tree object even if some referenced objects are missing.
