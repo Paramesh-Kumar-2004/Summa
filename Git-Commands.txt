@@ -711,3 +711,15 @@ Git Ls-Tree
     git ls-tree -d HEAD – Displays only directories in the current commit.
     git ls-tree -r --name-only HEAD – Displays only file and directory paths without additional Git metadata.
     git ls-tree branch-name – Displays the files and directories in a specific branch.
+
+
+
+
+
+Git Hash-Object
+
+git hash-object filename – Calculates and displays the Git object hash of a file without storing it.
+
+git hash-object -w filename – Calculates the hash and stores the file as a Git object in the repository.
+
+git hash-object --stdin – Reads content from standard input and displays its Git object hash.
