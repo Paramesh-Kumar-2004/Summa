@@ -717,9 +717,6 @@ Git Ls-Tree
 
 
 Git Hash-Object
-
-git hash-object filename – Calculates and displays the Git object hash of a file without storing it.
-
-git hash-object -w filename – Calculates the hash and stores the file as a Git object in the repository.
-
-git hash-object --stdin – Reads content from standard input and displays its Git object hash.
+    git hash-object filename – Calculates and displays the Git object hash of a file without storing it.
+    git hash-object -w filename – Calculates the hash and stores the file as a Git object in the repository.
+    git hash-object --stdin – Reads content from standard input and displays its Git object hash.
