@@ -740,11 +740,7 @@ Git Write-Tree
 
 
 Git Read-Tree
-
-git read-tree HEAD – Reads the tree from the current commit into the Git index (staging area).
-
-git read-tree branch-name – Reads the tree from a specific branch into the Git index.
-
-git read-tree --reset HEAD – Resets the Git index to match the current commit.
-
-git read-tree -m HEAD branch-name – Merges two trees into the Git index.
+    git read-tree HEAD – Reads the tree from the current commit into the Git index (staging area).
+    git read-tree branch-name – Reads the tree from a specific branch into the Git index.
+    git read-tree --reset HEAD – Resets the Git index to match the current commit.
+    git read-tree -m HEAD branch-name – Merges two trees into the Git index.
