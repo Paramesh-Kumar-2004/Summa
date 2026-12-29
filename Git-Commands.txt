@@ -744,3 +744,17 @@ Git Read-Tree
     git read-tree branch-name – Reads the tree from a specific branch into the Git index.
     git read-tree --reset HEAD – Resets the Git index to match the current commit.
     git read-tree -m HEAD branch-name – Merges two trees into the Git index.
+
+
+
+
+
+
+
+Git Commit-Tree
+
+git commit-tree tree-hash -m "Commit message" – Creates a commit object from an existing tree object with a commit message.
+
+git commit-tree tree-hash -p parent-commit-hash -m "Commit message" – Creates a commit object with a specified parent commit.
+
+git commit-tree tree-hash -p HEAD -m "New commit" – Creates a commit object using the current commit as its parent.
