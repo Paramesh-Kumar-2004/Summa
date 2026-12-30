@@ -755,3 +755,18 @@ Git Commit-Tree
     git commit-tree tree-hash -m "Commit message" – Creates a commit object from an existing tree object with a commit message.
     git commit-tree tree-hash -p parent-commit-hash -m "Commit message" – Creates a commit object with a specified parent commit.
     git commit-tree tree-hash -p HEAD -m "New commit" – Creates a commit object using the current commit as its parent.
+
+
+
+
+
+
+
+
+Git Merge-Base
+
+git merge-base branch1 branch2 – Finds the best common ancestor commit shared by two branches.
+
+git merge-base main feature – Finds the common ancestor between the main and feature branches.
+
+git merge-base --is-ancestor commit1 commit2 – Checks whether the first commit is an ancestor of the second commit.
