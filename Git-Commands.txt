@@ -764,9 +764,10 @@ Git Commit-Tree
 
 
 Git Merge-Base
+    git merge-base branch1 branch2 – Finds the best common ancestor commit shared by two branches.
+    git merge-base main feature – Finds the common ancestor between the main and feature branches.
+    git merge-base --is-ancestor commit1 commit2 – Checks whether the first commit is an ancestor of the second commit.
 
-git merge-base branch1 branch2 – Finds the best common ancestor commit shared by two branches.
 
-git merge-base main feature – Finds the common ancestor between the main and feature branches.
 
-git merge-base --is-ancestor commit1 commit2 – Checks whether the first commit is an ancestor of the second commit.
+    
