@@ -790,3 +790,20 @@ Git Format-Patch
     git format-patch -3 – Creates patch files for the latest 3 commits.
     git format-patch main..feature – Creates patch files for commits in the feature branch that are not in main.
     git format-patch -o patches/ main..feature – Saves the generated patch files inside the patches folder.
+
+
+
+
+
+
+Git Am (Apply Mailbox)
+
+git am patch-file.patch – Applies a patch file and creates a commit with its original author and commit message.
+
+git am *.patch – Applies all matching patch files in the current directory.
+
+git am --continue – Continues applying patches after resolving conflicts.
+
+git am --skip – Skips the current patch and continues with the next patch.
+
+git am --abort – Cancels the patch application process.
