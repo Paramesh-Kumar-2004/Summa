@@ -786,11 +786,7 @@ Git Range-Diff
 
 
 Git Format-Patch
-
-git format-patch -1 HEAD – Creates a patch file containing the latest commit's changes.
-
-git format-patch -3 – Creates patch files for the latest 3 commits.
-
-git format-patch main..feature – Creates patch files for commits in the feature branch that are not in main.
-
-git format-patch -o patches/ main..feature – Saves the generated patch files inside the patches folder.
+    git format-patch -1 HEAD – Creates a patch file containing the latest commit's changes.
+    git format-patch -3 – Creates patch files for the latest 3 commits.
+    git format-patch main..feature – Creates patch files for commits in the feature branch that are not in main.
+    git format-patch -o patches/ main..feature – Saves the generated patch files inside the patches folder.
