@@ -774,9 +774,6 @@ Git Merge-Base
 
 
 Git Range-Diff
-
-git range-diff branch1..branch2 branch3..branch4 – Compares two versions of commit ranges and shows how their commits differ.
-
-git range-diff main..feature main..updated-feature – Compares the commits in the original feature branch with the updated feature branch.
-
-git range-diff HEAD~3..HEAD HEAD~4..HEAD – Compares two ranges of recent commits.
+    git range-diff branch1..branch2 branch3..branch4 – Compares two versions of commit ranges and shows how their commits differ.
+    git range-diff main..feature main..updated-feature – Compares the commits in the original feature branch with the updated feature branch.
+    git range-diff HEAD~3..HEAD HEAD~4..HEAD – Compares two ranges of recent commits.
